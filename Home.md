@@ -6,4 +6,5 @@ Welcome to the 2025-Documentation wiki!
 # Code Documentation
 
 # Outside Resource Documentation
+Java FIRST Package Docs: https://github.wpilib.org/allwpilib/docs/release/java/edu/wpi/first/wpilibj/package-summary.html
 REVRobotics MAXSwerve Java Template: https://github.com/REVrobotics/MAXSwerve-Java-Template
