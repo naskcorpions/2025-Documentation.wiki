@@ -4,7 +4,7 @@ Welcome to the 2025-Documentation wiki!
 * [Unofficial] Password Storage: https://docs.google.com/spreadsheets/d/19dyXjd75PEDx_3tJ5sJiKeyuoKUVxWJBWyiB9wNKus8/edit?usp=sharing (Owned by JC Ho - leiadog11)
 
 # Code Documentation
+* Java FIRST Package Docs: https://github.wpilib.org/allwpilib/docs/release/java/edu/wpi/first/wpilibj/package-summary.html
 
 # Outside Resource Documentation
-* Java FIRST Package Docs: https://github.wpilib.org/allwpilib/docs/release/java/edu/wpi/first/wpilibj/package-summary.html
 * REVRobotics MAXSwerve Java Template: https://github.com/REVrobotics/MAXSwerve-Java-Template
