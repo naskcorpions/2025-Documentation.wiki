@@ -8,3 +8,4 @@ Welcome to the 2025-Documentation wiki!
 
 # Outside Resource Documentation
 * REVRobotics MAXSwerve Java Template: https://github.com/REVrobotics/MAXSwerve-Java-Template
+* WPI Installation Guide: https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/wpilib-setup.html 
