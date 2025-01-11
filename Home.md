@@ -1,7 +1,7 @@
 Welcome to the 2025-Documentation wiki!
 
 # Account Documentation
-Password Storage: https://docs.google.com/spreadsheets/d/19dyXjd75PEDx_3tJ5sJiKeyuoKUVxWJBWyiB9wNKus8/edit?usp=sharing
+Password Storage: https://docs.google.com/spreadsheets/d/19dyXjd75PEDx_3tJ5sJiKeyuoKUVxWJBWyiB9wNKus8/edit?usp=sharing (Owned by JC Ho - leiadog11)
 
 # Code Documentation
 
