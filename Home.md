@@ -14,3 +14,4 @@ Welcome to the 2025-Documentation wiki!
 * WPI Installation Guide: https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/wpilib-setup.html 
 * WPI Download (2025 Release): https://github.com/wpilibsuite/allwpilib/releases/tag/v2025.2.1
 * Phoenix Releases: https://github.com/CrossTheRoadElec/Phoenix-Releases/releases
+* PhotonVision Docs: https://docs.photonvision.org/en/latest/
